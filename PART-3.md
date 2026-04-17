@@ -29,7 +29,7 @@ Open `create-secret.sh` in VSCode. You will see a variables section at the top. 
 | `MARIADB_ROOT_PASSWORD` | `DB_ROOT_PASSWORD` | Your root password from Lab 12 |
 | `MARIADB_PASSWORD` | `DB_PASSWORD` | Your Flask user password from Lab 12 |
 
-> **Note:** `MARIADB_DATABASE`, `MARIADB_USER`, `DB_NAME`, `DB_USER`, and `DB_HOST` are already hardcoded in the script. Do not change them — they must stay consistent with what your Flask app expects.
+> **Note:** `MARIADB_DATABASE`, `MARIADB_USER`, `DB_NAME`, `DB_USER`, and `DB_HOST` are already hardcoded in the script. Do not change them, they must stay consistent with what your Flask app expects.
 
 Save the file, then navigate into your .gitignore that you copied over from your last lab and add a new line `create-secret.sh` to it. You do not want to expose your secrets to the world. Afterwards, run the script with the following command in your CLI:
 
