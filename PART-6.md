@@ -27,7 +27,7 @@ You will see the deleted pod enter `Terminating`. Within seconds, Kubernetes cre
 You did not run any command to restart it. The Deployment declared that one Flask replica should exist, and the cluster enforced that automatically.
 
 **Take a screenshot showing the old pod terminating and the new pod starting. Add it to your group document along with a written answer to this question below it:**
-> **Who decided to create a new pod? Walk through what happened inside Kubernetes from the moment you ran `kubectl delete pod`.**
+> - **Who decided to create a new pod? Walk through what happened inside Kubernetes from the moment you ran `kubectl delete pod`.**
 
 ### Step 6b: Run the Check Script
 
