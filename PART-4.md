@@ -2,7 +2,7 @@
 
 This is the core of the lab. You will complete three YAML files in your `k8s/` directory, one for each service in your application. Open each file in VSCode, read it fully, then fill in the blanks marked with `# FILL IN`.
 
-Before writing anything, research these questions and provide your answers in your group document:
+**Before writing anything, research these questions and provide your answers in your group document:**
 
 > - What is the difference between a Pod and a Deployment? Why would you never run a bare Pod in production?
 > - How does a Kubernetes Service know which Pods to send traffic to? What field connects them?
