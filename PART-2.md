@@ -37,3 +37,5 @@ docker push YOUR_USERNAME/apache-web:latest
 ```
 
 Watch the output. Docker uploads each layer separately. Layers already uploaded from a previous push are skipped automatically.
+
+****Take a screenshot of your successful image pushes and upload it into your group document.****
