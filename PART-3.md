@@ -48,5 +48,7 @@ kubectl describe secret db-credentials -n ticket-app
 
 Notice that `describe` shows the keys but not the values. Kubernetes does not expose Secret values in plain text through standard commands.
 
+**Take a screenshot of your `kubectl describe` command showing that it ran successfully and shows the proper output. Upload it into your group's document.**
+
 **Answer the following question and record it into your group's document.**
 > **Research question:** A Kubernetes Secret stores values in base64 encoding, not encryption. What does that mean for how secure they actually are? What additional tool or practice would a production team use to protect cluster secrets?
