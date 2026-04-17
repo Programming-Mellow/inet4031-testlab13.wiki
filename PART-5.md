@@ -10,6 +10,8 @@ kubectl apply -f k8s/
 
 You should see output confirming each resource was created: the PVC, three Deployments, and three Services.
 
+**Take a screenshot to show that each resource was created successfully. Upload it into your group's document.**
+
 ### Step 5b: Watch Your Pods Start
 
 ```bash
