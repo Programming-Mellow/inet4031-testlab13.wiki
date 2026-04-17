@@ -1,6 +1,6 @@
 ## Part 4: Write Your Kubernetes Manifests
 
-This is the core of the lab. You will complete three YAML files in your `k8s/` directory — one for each service in your application. Open each file in VSCode, read it fully, then fill in the blanks marked with `# FILL IN`.
+This is the core of the lab. You will complete three YAML files in your `k8s/` directory, one for each service in your application. Open each file in VSCode, read it fully, then fill in the blanks marked with `# FILL IN`.
 
 Before writing anything, discuss these questions with your group:
 
