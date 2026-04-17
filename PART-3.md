@@ -16,6 +16,8 @@ kubectl get namespaces
 
 From this point on, every `kubectl` command that touches your application will include `-n ticket-app` at the end.
 
+**Take a screenshot showing that both bash commands were able to run successfully. Add it into your group document.**
+
 ### Step 3b: Create a Secret
 
 In Lab 12, your database credentials lived in a `.env` file that you kept out of version control with `.gitignore`. Kubernetes has a native resource type for sensitive data: a **Secret**.
