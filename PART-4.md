@@ -4,9 +4,8 @@ This is the core of the lab. You will complete three YAML files in your `k8s/` d
 
 Before writing anything, discuss these questions with your group:
 
-- What is the difference between a Pod and a Deployment? Why would you never run a bare Pod in production?
-- How does a Kubernetes Service know which Pods to send traffic to? What field connects them?
-- In your `docker-compose.yml`, Flask connected to MariaDB using the hostname `db`. How does that same hostname work inside Kubernetes?
+> - What is the difference between a Pod and a Deployment? Why would you never run a bare Pod in production?
+> - How does a Kubernetes Service know which Pods to send traffic to? What field connects them?
 
 ---
 
