@@ -35,7 +35,7 @@ cd inet4031-lab13
 
 ### Bring Over Your Lab 12 Work
 
-Your Lab 12 application files are the foundation for this lab. Using the VSCode Remote-SSH file explorer, drag the following from your `inet4031-testlab12` folder into your new `inet4031-lab13` folder:
+Your Lab 12 application files are the foundation for this lab. Using the VSCode Remote-SSH file explorer, drag the following from your `inet4031-testlab12` folder into your new `inet4031-testlab13` folder:
 
 - `apache/`
 - `app/`
