@@ -30,6 +30,8 @@ After 60-90 seconds, all three pods should show `Running`:
 kubectl get pods -n ticket-app
 ```
 
+**Take a screenshot of `kubectl get pods -n ticket-app` showing all three pods Running and add it to your group document.**
+
 Check your other resources:
 
 ```bash
@@ -60,5 +62,3 @@ Verify the tickets API:
 ```bash
 curl http://localhost:30080/api/tickets
 ```
-
-**Take a screenshot of `kubectl get pods -n ticket-app` showing all three pods Running and add it to your group document.**
