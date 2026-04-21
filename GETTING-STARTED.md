@@ -39,7 +39,7 @@ Your Lab 12 application files are the foundation for this lab. Using the VSCode 
 
 - `apache/`
 - `app/`
-- `README.md` — this will override the placeholder README already in the Lab 13 repo
+- `README.md`
 - `.gitignore`
 
 When you are done, your Lab 13 directory should look like this:
