@@ -30,6 +30,7 @@ Open `create-secret.sh` in VSCode. You will see a variables section at the top. 
 |---|---|---|
 | `MARIADB_ROOT_PASSWORD` | `DB_ROOT_PASSWORD` | Your root password from Lab 12 |
 | `MARIADB_PASSWORD` | `DB_PASSWORD` | Your Flask user password from Lab 12 |
+| `DB_PASSWORD` | `DB_PASSWORD` | Your Flask user password from Lab 12 |
 
 > **Note:** `MARIADB_DATABASE`, `MARIADB_USER`, `DB_NAME`, `DB_USER`, and `DB_HOST` are already hardcoded in the script. Do not change them, they must stay consistent with what your Flask app expects.
 
