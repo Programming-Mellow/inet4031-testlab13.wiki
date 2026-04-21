@@ -9,5 +9,3 @@ Before writing any YAML, work through these questions with your group and record
 2. What does "desired state" mean in the context of Kubernetes? Who declares it, and what is responsible for continuously enforcing it?
 
 3. What does Kubernetes add that Docker Compose cannot provide? What does it give up to get those capabilities?
-
-You will revisit questions 2 and 3 in Part 5 once you have seen them in action.
