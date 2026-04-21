@@ -111,7 +111,7 @@ source ~/.bashrc
 
 > **Why the extra step?** k3s's built-in `kubectl` defaults to `/etc/rancher/k3s/k3s.yaml` even when `~/.kube/config` exists. Setting `KUBECONFIG` explicitly ensures your user-owned copy is always used instead.
 
-> After running `source ~/.bashrc`, close and reopen your VSCode terminal (or disconnect and reconnect Remote-SSH) so the new environment variable is picked up. The `source` command only applies to the current session, new terminals won't have it until they load `.bashrc` fresh.
+> After running `source ~/.bashrc`, close and reopen your VSCode terminal (or disconnect and reconnect Remote-SSH) so the new environment variable is picked up.
 
 ### Verify Your Installation
 
