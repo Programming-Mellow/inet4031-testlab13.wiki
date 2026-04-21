@@ -22,7 +22,7 @@ The `-w` flag watches for changes in real time. Keep this running and observe wh
 
 ---
 
-### Step 5b: Confirm Everything Is Running
+### Step 5c: Confirm Everything Is Running
 
 After 60-90 seconds, all three pods should show `Running`:
 
