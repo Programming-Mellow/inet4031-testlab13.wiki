@@ -37,7 +37,7 @@ kubectl get services -n ticket-app
 kubectl get pvc -n ticket-app
 ```
 
-Your PVC should show `Bound`. This means k3s's local-path provisioner automatically created storage on your VM and bound it to your claim — no manual volume setup required.
+Your PVC should show `Bound`. This means k3s's local-path provisioner automatically created storage on your VM and bound it to your claim, no manual volume setup required.
 
 ### Step 5d: Access the Dashboard
 
