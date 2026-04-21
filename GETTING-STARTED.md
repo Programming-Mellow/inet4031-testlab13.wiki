@@ -87,8 +87,6 @@ Then verify you have enough free space (you want at least 3–4GB available on y
 df -h
 ```
 
-Look at the row mounted on `/`. If `Avail` is below 3G, let us know before continuing.
-
 ### Install k3s
 
 ```bash
