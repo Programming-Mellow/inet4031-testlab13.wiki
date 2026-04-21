@@ -46,7 +46,7 @@ If a check fails, the script will print the specific failure and a hint. Fix the
 
 You copied your Lab 12 README into this repository earlier. Keep everything already in it — it tells the story of where this application started. Below the existing Lab 12 content, add a new section for Lab 13 that covers:
 
-- A brief description of what changed — your application is now running in Kubernetes instead of Docker Compose
+- A brief description of what changed, your application is now running in Kubernetes instead of Docker Compose
 - The commands to deploy (`kubectl apply -f k8s/`)
 - The URL to access the dashboard (`http://<VM-IP>:30080`)
 - And **optional**, any feedback that you'd love to provide us so we can work towards providing a better experience!
