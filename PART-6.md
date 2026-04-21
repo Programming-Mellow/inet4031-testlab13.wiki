@@ -22,7 +22,7 @@ Then immediately watch what happens:
 kubectl get pods -n ticket-app -w
 ```
 
-You will see the deleted pod enter `Terminating`. Within seconds, Kubernetes creates a replacement. If the output appears frozen after 30-60 seconds, press `Ctrl+C` and rerun the same command, the new pod may already be running.
+You will see the deleted pod enter `Terminating` and may display the status `Error` multiple times. Within seconds, Kubernetes creates a replacement. If the output appears frozen after 30-60 seconds, press `Ctrl+C` and rerun the same command, the new pod may already be running.
 
 You did not run any command to restart it. The Deployment declared that one Flask replica should exist, and the cluster enforced that automatically.
 
