@@ -51,13 +51,4 @@ You copied your Lab 12 README into this repository earlier. Keep everything alre
 - The URL to access the dashboard (`http://<VM-IP>:30080`)
 - And **optional**, any feedback that you'd love to provide us so we can work towards providing a better experience!
 
-Then commit and push your completed work:
-
-```bash
-git add k8s/
-git add README.md
-git commit -m "Lab 13: Add Kubernetes manifests for k3s deployment"
-git push
-```
-
-Paste your repository link into your group document.
+Then commit and push your completed work into your repository. Paste your repository link into your group document.
