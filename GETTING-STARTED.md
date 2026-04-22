@@ -53,7 +53,6 @@ inet4031-lab13/
 │   ├── db-deployment.yaml
 │   ├── app-deployment.yaml
 │   └── web-deployment.yaml
-├── .gitignore
 ├── check-lab13.sh       ← already here from the repo
 ├── create-secret.sh     ← already here from the repo
 └── README.md            ← copied from Lab 12, you will update this later
