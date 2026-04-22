@@ -1,6 +1,6 @@
 ## Part 1: Why Kubernetes?
 
-Before writing any YAML, work through these questions with your group and **record your answers in your group document. **The goal is to build a mental model before the hands-on work makes it concrete.
+Before writing any YAML, work through these questions with your group and **record your answers in your group document.** The goal is to build a mental model before the hands-on work makes it concrete.
 
 **Questions to answer:**
 
