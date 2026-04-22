@@ -29,7 +29,7 @@ Open VSCode and use the Remote-SSH extension to connect to your Ubuntu Server VM
 ### Clone the Lab 13 Repository
 
 ```bash
-git clone https://github.com/Programming-Mellow/inet4031-lab13.git
+git clone https://github.com/Programming-Mellow/inet4031-testlab13.git
 cd inet4031-lab13
 ```
 
