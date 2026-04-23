@@ -20,7 +20,7 @@ You are not starting from scratch. Your Lab 12 application is the foundation. By
 
 ## Getting Started
 
-This lab uses a new repository that builds on your Lab 12 work. You will clone the Lab 13 repo, bring your completed Lab 12 files into it, and work from there for the rest of the lab.
+This lab uses a new repository that builds on your Lab 12 work. You will clone the Lab 13 repo into **your new repository**, bring your completed Lab 12 files into it, and work from there for the rest of the lab.
 
 ### Connect to Your VM
 
